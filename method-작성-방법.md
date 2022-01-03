@@ -7,10 +7,10 @@
  Docstring 을 읽고 사용 유저는 해당 method 의 주요 기능을 이해 할 수 있어야 한다.   
  함수를 사용하기 위한 방법(Usage) 와 그리고 입력 Argument 또는 Parameter 등을 기재해야 하며 반환되는 변수에 대해 설명한다.    
 
-  1.1 Description 작성   
-  1.2 Usage 작성   
-  1.3 Args or Params 작성   
-  1.4 Returns 작성   
+      1.1 Description 작성   
+      1.2 Usage 작성   
+      1.3 Args or Params 작성   
+      1.4 Returns 작성   
 
 2. `한 줄 주석` 작성
  한 줄 주석의 목적은 Description에 소개된 기능 및 설명을 코드 수준에서 설명하기 위함이다.   
