@@ -21,6 +21,12 @@
 def pads(images, height, width, location='random'):
     """
     Description:
+        입력된 이미지에 zero-padding 을 수행해 지정된 크기로 (height, width)로 만듭니다.
+        location argument 에 따라 중앙에 이미지를 놓고 주변부에 padding 을 수행 할 지 
+        아니면 임의의 위치에 이미지를 놓고 padding 을 할 지 결정 할 수 있습니다.
+    Usage:
+        imgs = pads(imgs, 256, 256, 'random')
+        imgs = pads(imgs, 256, 256, 'center')
     Args:
         images: ndarray, shape = (N, H, W, C) or (N, H, W)
         height: int, output array 의 height size
