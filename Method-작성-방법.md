@@ -17,6 +17,8 @@
  한 줄 주석의 목적은 또한 사용자가 코드를 읽지 않고 한 줄 주석을 읽어 코드의 이해를 대신 하기 위함이다.   
 
  
+
+### Example
 ```python
 def pads(images, height, width, location='random'):
     """
