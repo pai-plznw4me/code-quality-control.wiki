@@ -1,4 +1,4 @@
-# Python class 주석 작성 요령
+# Class 주석 작성 요령
 
 Python class 주석은 아래와 같은 방법으로 작성되는것을 원칙으로 한다.  
 
