@@ -48,4 +48,4 @@ class Calculator:
             raise NotImplementedError
 ```
 
-클래스 내부의 `instance method`, `class method` 의 주석은 아래와 [`method 주석 생성 방법`]() 과 동일하다.
+클래스 내부의 `instance method`, `class method` 의 주석은 아래와 [`method 주석 생성 방법`](https://github.com/pai-plznw4me/code-quality-control/wiki/Method-%EC%9E%91%EC%84%B1-%EB%B0%A9%EB%B2%95) 과 동일하다.
