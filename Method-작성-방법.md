@@ -41,11 +41,12 @@ def pads(images, height, width, location='random'):
 
     """
     if location == 'random':
+        # 이미지를 최종 출력 이미지 위 랜덤한 위치에 둔 후 zero-padding 을 수행합니다. 
         seq = iaa.Sequential([
             iaa.PadToFixedSize(width=width, height=height)])
         imgs = seq(images=images)
     elif location == 'center':
-        # 이미지를 중앙에 위치하게 합니다.
+        # 이미지를 최종 출력 이미지 위 중앙 위치에 둔 후 zero-padding 을 수행합니다. 
         imgs = []
         for image in images:
             assert len(image.shape) == 3, '이미지는 color 이미지여야 합니다.'
@@ -55,9 +56,10 @@ def pads(images, height, width, location='random'):
             # 이미지가 놓일 시작 위치를 찾습니다.
             h_gap = int((height - img_h) / 2)
             w_gap = int((width - img_w) / 2)
-
+            
+            # 이미지를 지정된 위치에 붙여 넣습니다. 
             background[h_gap:h_gap + img_h, w_gap:w_gap + img_w] = image
-            # 이미지가 놓일 시작 위치를 찾습니다.
+            
             imgs.append(background)
     else:
         raise NotImplementedError
