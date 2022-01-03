@@ -1,0 +1,53 @@
+`Python` method or function 은 아래와 같은 방법으로 작성되는것을 원칙으로 한다. 
+
+1. `Docstring` 작성 
+ 1.1 Description 작성 
+ 1.2 Usage 작성 
+ 1.3 Args 작성 
+ 1.4 Returns 작성 
+
+2. `한 줄 주석` 작성
+ 한 줄 주석의 목적은 Description에 소개된 기능 및 설명을 코드 수준에서 설명하기 위함이다. 
+
+ 
+```python
+
+def pads(images, height, width, location='random'):
+    """
+    Description:
+    Args:
+        images: ndarray, shape = (N, H, W, C) or (N, H, W)
+        height: int, output array 의 height size
+        width: int, output array 의 width size
+        location:
+            random: image 을 최종 출력 array random 한 위치에 둠
+            center: image 을 최종 출력 array 중심에 둠
+    Returns: imgs, ndarray, shape=(N, height, width, C) or (N, height, width)
+
+    """
+    if location == 'random':
+        seq = iaa.Sequential([
+            iaa.PadToFixedSize(width=width, height=height)])
+        imgs = seq(images=images)
+    elif location == 'center':
+        # 이미지를 중앙에 위치하게 합니다.
+        imgs = []
+        for image in images:
+            assert len(image.shape) == 3, '이미지는 color 이미지여야 합니다.'
+            img_h, img_w, img_ch = image.shape
+            background = np.zeros((height, width, img_ch)).astype(int)
+
+            # 이미지가 놓일 시작 위치를 찾습니다.
+            h_gap = int((height - img_h) / 2)
+            w_gap = int((width - img_w) / 2)
+
+            background[h_gap:h_gap + img_h, w_gap:w_gap + img_w] = image
+            # 이미지가 놓일 시작 위치를 찾습니다.
+            imgs.append(background)
+    else:
+        raise NotImplementedError
+    imgs = np.array(imgs)
+    return imgs
+
+
+```
