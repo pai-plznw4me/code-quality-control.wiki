@@ -1,6 +1,9 @@
+# Method 주석 및 Docstring 
 `Python` method or function 은 아래와 같은 방법으로 작성되는것을 원칙으로 한다. 
 
 1. `Docstring` 작성 
+ Docstring 의 목적은 함수의 핵심적인 기능을 요약해 설명하기 위함 및 사용시 반드시 주의해야 하는 부분들에 대한 
+ Docstring 을 읽고 사용 유저는 해당 method 의 주요 기능을 이해 할 수 있어야 하낟. 
  1.1 Description 작성 
  1.2 Usage 작성 
  1.3 Args 작성 
@@ -8,10 +11,10 @@
 
 2. `한 줄 주석` 작성
  한 줄 주석의 목적은 Description에 소개된 기능 및 설명을 코드 수준에서 설명하기 위함이다. 
+즉 
 
  
 ```python
-
 def pads(images, height, width, location='random'):
     """
     Description:
