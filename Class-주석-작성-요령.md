@@ -1,10 +1,17 @@
 # Class 주석 작성 요령
 
-Python class 주석은 아래와 같은 방법으로 작성되는것을 원칙으로 한다.  
+class 내의 주석은 총 3가지로 나뉘어진다. 
 
-1. class `Docstring`은 class 이름 아래에 작성한다. 
-2. `Docstring` 내에는 `class` 에 대한 설명과 `__init__` 함수 설명 및 argument 도 같이 추가해 작성한다. 
-3. class 내부에 정의되어 있는 모든 method 들에 대해 [`method 주석 생성 방법`](https://github.com/pai-plznw4me/code-quality-control/wiki/Method-%EC%9E%91%EC%84%B1-%EB%B0%A9%EB%B2%95) 을 참조하여 주석을 작성한다. 
+1. class docstring 
+2. method docstring 
+3. 한 줄 주석
+
+Python class 주석은 아래와 같은 방법으로 작성되는것을 원칙으로 한다.   
+1. class `Docstring`은 class 이름 아래에 작성한다.  
+2. `Docstring` 내에는 `class` 에 대한 설명과 `__init__` 함수 설명 및 argument 도 같이 추가해 작성한다.  
+
+method 주석은 아래와 같은 방법으로 작성되는 것을 원칙으로 한다. 
+1. class 내부에 정의되어 있는 모든 method 들에 대해 [`method 주석 생성 방법`](https://github.com/pai-plznw4me/code-quality-control/wiki/Method-%EC%9E%91%EC%84%B1-%EB%B0%A9%EB%B2%95) 을 참조하여 주석을 작성한다. 
 
 ```python
 class Calculator:
