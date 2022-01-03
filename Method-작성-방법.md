@@ -4,7 +4,7 @@
 1. `Docstring` 작성 
  Docstring 의 목적은 함수의 핵심적인 기능을 요약해 설명하기 위함이며 또한  
  해당 함수 사용시 반드시 주의해야 하는 부분들에 대한 설명이 추가 된다.   
- Docstring 을 읽고 사용 유저는 해당 method 의 주요 기능을 이해 할 수 있어야 한다.   
+ Docstring 을 읽고 사용 유저는 해당 method 의 주요 기능을 이해 할 수 있어야 한다.  
  함수를 사용하기 위한 방법(Usage) 와 그리고 입력 Argument 또는 Parameter 등을 기재해야 하며 반환되는 변수에 대해 설명한다.    
 
       1.1 Description 작성   
@@ -21,11 +21,14 @@
 def pads(images, height, width, location='random'):
     """
     Description:
-        입력된 이미지에 zero-padding 을 수행해 지정된 크기로 (height, width)로 만듭니다.
+        입력된 여러장의 이미지에 zero-padding 을 수행해 지정된 크기로 (height, width)로 만듭니다.
         location argument 에 따라 중앙에 이미지를 놓고 주변부에 padding 을 수행 할 지 
         아니면 임의의 위치에 이미지를 놓고 padding 을 할 지 결정 할 수 있습니다.
+        
     Usage:
+        # usage 1
         imgs = pads(imgs, 256, 256, 'random')
+        # usage 2
         imgs = pads(imgs, 256, 256, 'center')
     Args:
         images: ndarray, shape = (N, H, W, C) or (N, H, W)
