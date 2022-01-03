@@ -16,7 +16,4 @@ repository 최상위 폴더 위에 있으며 `readme.md` 란 이름으로 작성
 개발자 메뉴얼과 유사하다. source 을 설명하는 항목들이 들어간다.  
 각 method 또는 class 에 대한 설명들이 들어 있다.  
 `src` 폴더 아래에 들어 있으며 `readme.md` 란 이름으로 작성하는 것을 원칙으로 한다.  
-
-class method 들의 상속 여부 및 사용 여부를 포함한 개요도를 포함하고 있으며   
-각 method , class 별 `간단한 설명(description)`, `인자(argument) 설명`, `사용 방법(Usage)` 등이 포함된다. 
-
+(※ 주석이 잘 달려 있다면 주석의 내용을 사용해도 무방하다.실제로 numpy, keras 등의 주석이 keras 홈페이지 내 method 설명 및 인자설명과 동일하다.)
