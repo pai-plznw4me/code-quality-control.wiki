@@ -24,7 +24,7 @@ class Calculator:
         calc(3,5)
 
     Args:
-       operator: string, 지정된 연산자를 사용 가능합니다. 현재 버전에서는 2가지 연산자 기능 제공 (+, -)
+       :param operator: string, 지정된 연산자를 사용 가능합니다. 현재 버전에서는 2가지 연산자 기능 제공 (+, -)
     """
 
     def __init__(self, operator):
