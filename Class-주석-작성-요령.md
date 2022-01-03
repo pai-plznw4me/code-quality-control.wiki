@@ -24,7 +24,8 @@ class Calculator:
         calc(3,5)
 
     Args:
-       :param operator: string, 지정된 연산자를 사용 가능합니다. 현재 버전에서는 2가지 연산자 기능 제공 (+, -)
+       operator: char
+
     """
 
     def __init__(self, operator):
@@ -35,9 +36,9 @@ class Calculator:
         Description:
             지정된 연사자를 활용해 이항 연산을 수행 합니다.
 
-        :param a: float,
-        :param b: float,
-        :return: float,
+        :param float a: 이항 연산자 중 첫번째 인자
+        :param float b: 이항 연산자 중 두번째 인자
+        :return float: 이항 연사자 출력 값
         """
         if self.operator == '+':
             return a + b
@@ -47,4 +48,10 @@ class Calculator:
 
         else:
             raise NotImplementedError
+
+if __name__ == '__main__':
+    calc = Calculator('+')
+    print(calc(3, 4))
+    calc = Calculator('-')
+    print(calc(3, 4))
 ```
